@@ -2,7 +2,7 @@
 
 A complete, interactive Tic Tac Toe game built with React using functional components and hooks.
 
-## Features
+## Features:
 
 ✅ **3x3 Game Board** - Classic tic-tac-toe grid  
 ✅ **Two Player Mode** - X and O alternating turns  
